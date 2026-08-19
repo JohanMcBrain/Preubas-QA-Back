@@ -1,2 +1,1 @@
-# Preubas-QA-Back
-Pruebas de InnovaCore Backend
+# -ScanEat-Backend-Desarrollo
